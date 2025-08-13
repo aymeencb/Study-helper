@@ -1,0 +1,57 @@
+body {
+    font-family: 'Book Antiqua', sans-serif;
+    background: #f1e6d2;
+    padding: 40px;
+    color: #210706;
+  }
+  
+  h1 {
+    color: #5e657b;
+  }
+  
+  .tabs button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    background-color: #f5eada;
+    color: #891d1a;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+  
+  .tab {
+    display: none;
+    margin-top: 30px;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    margin: 5px 0;
+    background: #fdf0d5;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px #0000001a;
+  }
+  
+  button {
+    cursor: pointer;
+  }
+  
+  input[type="text"] {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #fff3e9;
+  }
+  
+  #flashPractice {
+    border: 1px dashed #d9d7bf;
+    padding: 10px;
+    max-width: 400px;
+  }
+  
+  

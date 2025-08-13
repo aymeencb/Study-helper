@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Knowledge gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button onclick="toggleTheme()" style="float: right; margin-top: -50px;">🌓 Toggle Theme</button>
+  <button onclick="exportNotes()" style="float: right; margin-top: -50px; margin-right: 120px;">💾 Export Notes</button>
+
+  <h1> Gallery</h1>
+
+  <div class="note-form">
+    <input type="text" id="noteTitle" placeholder="Note title" />
+    <input type="text" id="noteTags" placeholder="Tags (comma-separated)" />
+    <textarea id="noteContent" placeholder="Write your note here..."></textarea>
+    <button onclick="addNote()">➕ Add Note</button>
+  </div>
+
+  <hr>
+
+  <input type="text" id="searchInput" placeholder="Search notes..." oninput="renderNotes()" />
+
+  <div id="notesContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

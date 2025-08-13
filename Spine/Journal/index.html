@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mood tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <button onclick="toggleTheme()" class="theme-toggle">🌓 Theme</button>
+  <button onclick="exportEntries()" class="export-btn">💾 Export</button>
+
+  <h1>📝 Journal</h1>
+
+  <div class="journal-form">
+    <label for="journalDate">Date</label>
+    <input type="date" id="journalDate" />
+
+    <label for="journalMood">Mood</label>
+    <select id="journalMood">
+      <option value="">Select mood</option>
+      <option value="😊">😊 Happy</option>
+      <option value="😔">😔 Sad</option>
+      <option value="😤">😤 Frustrated</option>
+      <option value="😌">😌 Calm</option>
+      <option value="🤩">🤩 Inspired</option>
+    </select>
+
+    <label for="journalPrompt">Prompt</label>
+    <div id="journalPrompt" class="prompt-box"></div>
+    <button onclick="generatePrompt()">🔁 New Prompt</button>
+
+    <textarea id="journalEntry" placeholder="Write something..."></textarea>
+    <button onclick="saveEntry()">💾 Save Entry</button>
+  </div>
+
+  <hr>
+
+  <h2>📅 Past Entries</h2>
+  <div id="entriesContainer"></div>
+
+  <h2>📊 Mood Analytics</h2>
+  <canvas id="moodChart" height="150"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

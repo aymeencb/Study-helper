@@ -1,0 +1,120 @@
+body {
+    font-family: 'Book Antiqua', sans-serif;
+    background: #f3f0f5;
+    color: #210706;
+    padding: 40px;
+    max-width: 700px;
+    margin: auto;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #792e29;
+  }
+  
+  .theme-toggle, .export-btn {
+    float: right;
+    margin-left: 10px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  
+  .journal-form {
+    margin-top: 20px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+  
+  textarea, select, input[type="date"] {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    border: 1px solid #d3c3b7;
+    background: #f3f0f5;
+    resize: vertical;
+  }
+  
+  .prompt-box {
+    background: #f4e6e9;
+    padding: 10px;
+    border-radius: 8px;
+    font-style: italic;
+    margin-top: 10px;
+  }
+  
+  button {
+    margin-top: 10px;
+    background: #603a30;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .entry {
+    background: #fff;
+    border-left: 5px solid #d6b1c2;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    position: relative;
+  }
+  
+  .entry .date {
+    font-size: 14px;
+    color: #999;
+  }
+  
+  .entry .mood {
+    font-size: 20px;
+    margin-bottom: 5px;
+  }
+  
+  .entry button {
+    background: none;
+    color: #603a30;
+    float: right;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  canvas {
+    margin-top: 20px;
+  }
+  
+  /* Dark Mode */
+  .dark-mode {
+    background: #1e1b1f;
+    color: #f3eef2;
+  }
+  
+  .dark-mode .journal-form,
+  .dark-mode .entry {
+    background: #2d262f;
+    border-color: #644b61;
+  }
+  
+  .dark-mode select,
+  .dark-mode textarea,
+  .dark-mode input[type="date"] {
+    background: #2f2a33;
+    color: #eee;
+    border-color: #444;
+  }
+  
+  .dark-mode .prompt-box {
+    background: #3a2f3e;
+    color: #e0d4e4;
+  }
+  
+  
+  

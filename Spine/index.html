@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>study helper V.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<body>
+
+  <h1> Library</h1>
+  <div class="tabs">
+    <button onclick="showTab('subjects')">📚 Subjects</button>
+    <button onclick="showTab('todo')">✅ To-Do</button>
+    <button onclick="showTab('flashcards')">🃏 Flashcards</button>
+    <button onclick="showTab('pomodoro')">⏲️ Pomodoro</button>
+  </div>
+
+  <div id="subjects" class="tab">
+    <h2>📚 Subject Tracker</h2>
+    <input type="text" id="subjectInput" placeholder="New subject..." />
+    <button onclick="addSubject()">Add Subject</button>
+    <h3>📈 Time Spent (Pomodoro)</h3>
+<canvas id="progressChart" width="400" height="200"></canvas>
+
+    <ul id="subjectList"></ul>
+  </div>
+
+  <div id="todo" class="tab">
+    <h2>✅ To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="New task..." />
+    <button onclick="addTask()">Add Task</button>
+    <ul id="todoList"></ul>
+  </div>
+
+  <div id="flashcards" class="tab">
+   <h2>🃏 Flashcards</h2>
+
+<select id="flashcardSubject">
+  <option value="">-- Select Subject --</option>
+</select>
+<br><br>
+
+<input type="text" id="flashcardQ" placeholder="Question" />
+<input type="text" id="flashcardA" placeholder="Answer" />
+<button onclick="addFlashcard()">➕ Add Card</button>
+
+<ul id="flashcardList"></ul>
+
+<hr>
+<h3>🔁 Practice Mode</h3>
+<button onclick="startFlashPractice()">Start Practice</button>
+<div id="flashPractice" style="margin-top: 10px;"></div>
+  </div>
+
+  <div id="pomodoro" class="tab">
+    <h2>⏲️ Pomodoro Timer</h2>
+
+<label for="pomoSubject">Subject:</label>
+<select id="pomoSubject">
+  <option value="">-- Select Subject --</option>
+</select>
+
+<h3 id="pomoTimer">25:00</h3>
+<button onclick="startPomodoro()">▶️ Start</button>
+<button onclick="pausePomodoro()">⏸️ Pause</button>
+<button onclick="resetPomodoro()">🔄 Reset</button>
+
+<p id="pomoStatus">Status: Ready</p>
+<p id="sessionCount">Sessions Completed: 0</p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
